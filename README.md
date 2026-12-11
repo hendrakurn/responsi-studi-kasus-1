@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Hendra Kurnia Maliqi
+NIU : 542344
+Sesi : 1
+Secret String : 2cde6e630d628fbccfca1d0693d3f45c5a341d7f56a47b7529856c8f9ca3bd1f20261211030324
 
 ## Checklist Responsi
 
